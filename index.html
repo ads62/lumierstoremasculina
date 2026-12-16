@@ -1,0 +1,151 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lumier Store · Moda masculina em Santa Rita do Sapucaí</title>
+<meta name="description" content="Camisetas e bermudas masculinas em Santa Rita do Sapucaí. Entrega grátis na cidade, pedido pelo direct.">
+<style>
+@font-face{font-family:Bod;src:url(assets/bodoni.woff2);font-display:swap}
+@font-face{font-family:BodI;src:url(assets/bodoni-i.woff2);font-display:swap}
+@font-face{font-family:Cond;src:url(assets/cond.woff2);font-display:swap}
+@font-face{font-family:Bar;src:url(assets/barlow.woff2);font-display:swap}
+:root{--k:#0c0c0e;--g:#17171a;--s:#c9c9ce;--w:#ecebe9;--chrome:linear-gradient(100deg,#8d8d94,#f6f6f8 30%,#9c9ca3 52%,#fff 70%,#86868d)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--k);color:var(--w);font:17px/1.55 Bar,sans-serif;overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+h1,h2{font-family:Bod,serif;font-weight:400;line-height:1.02}
+.c{font-family:Cond,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.ch{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:fixed;z-index:20;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top)) 20px 12px;transition:background .3s}
+nav.on{background:rgba(12,12,14,.92)}nav b{font:400 19px Bod;letter-spacing:.32em}nav a.l{display:flex;gap:22px;text-decoration:none}
+nav span a{margin-left:22px;text-decoration:none;font-size:15px}
+/* HERO */
+#hero{height:520svh;position:relative}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:radial-gradient(70% 55% at 50% 52%,#26262b,var(--k) 75%)}
+.arc{position:absolute;left:50%;top:11svh;width:min(94vw,760px);transform:translateX(-50%);overflow:visible;z-index:2}
+.pc{position:absolute;left:50%;top:45%;height:min(52svh,108vw);width:min(88vw,620px);transform:translate(-50%,-50%);object-fit:contain;filter:drop-shadow(0 34px 30px rgba(0,0,0,.75));opacity:0;will-change:transform,opacity}
+.cap{position:absolute;left:20px;right:20px;bottom:calc(5svh + env(safe-area-inset-bottom));text-align:center;z-index:3;opacity:0;will-change:transform,opacity;pointer-events:none}
+.cap h1,.cap h2{font-size:clamp(34px,6.4vw,66px);text-shadow:0 2px 20px #000}
+.cap p{color:var(--s);margin-top:8px;text-shadow:0 1px 10px #000}.cap .c{font-size:19px}
+.hint{font-size:13px!important;letter-spacing:.2em;margin-top:14px!important}
+/* CATALOGO */
+#pecas{background:var(--w);color:var(--k);padding:96px 20px 110px}
+.wrap{max-width:1120px;margin:auto}h2{font-size:clamp(40px,7vw,84px)}h2 i{font-family:BodI}
+.lead{max-width:46ch;margin-top:14px;color:#45454a}
+.fil{display:flex;gap:28px;margin:36px 0 10px;border-bottom:1px solid #bdbcba}
+.fil button{font:600 22px Cond;text-transform:uppercase;padding:10px 0;border-bottom:3px solid transparent}.fil [aria-pressed=true]{border-color:var(--k)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:28px}
+.it{grid-column:span 4;padding-top:52px;display:flex;flex-direction:column}.it.big{grid-column:span 8}.it.off{display:none}
+.ph{position:relative;flex:1;display:grid;place-items:center;min-height:320px}
+.ph img{max-height:400px;filter:drop-shadow(0 22px 18px rgba(0,0,0,.28));transition:transform .5s}.big .ph img{max-height:520px}
+.it:hover .ph img{transform:translateY(-8px) rotate(-1.2deg)}
+.tag{position:absolute;right:4px;top:0;background:var(--k);color:#fff;padding:22px 12px 9px;text-align:center;font:600 26px/1 Cond;transform-origin:50% 8px;clip-path:polygon(22% 0,78% 0,100% 16%,100% 100%,0 100%,0 16%);min-width:58px}
+.tag::before{content:"";position:absolute;top:6px;left:calc(50% - 4px);width:8px;height:8px;border-radius:50%;background:var(--w)}
+.tag small{display:block;font-size:11px;letter-spacing:.18em;margin-bottom:3px}
+.it.in .tag{animation:sw 1.6s ease-out}@keyframes sw{0%{transform:rotate(16deg)}30%{transform:rotate(-9deg)}55%{transform:rotate(5deg)}80%{transform:rotate(-2deg)}100%{transform:none}}
+.it h3{font:400 25px/1.15 Bod;margin-top:18px}.it p{font-size:15px;color:#55555a}
+.row{display:flex;gap:22px;margin-top:10px;flex-wrap:wrap}
+.lk{font:600 18px Cond;text-transform:uppercase;border-bottom:2px solid currentColor;padding:4px 0;text-decoration:none}
+/* PAR */
+#par{padding:100px 20px;background:var(--g)}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-top:30px}
+.look{display:flex;flex-direction:column;align-items:center;min-height:620px;justify-content:center;background:radial-gradient(closest-side,#35353b,transparent)}
+.look img{filter:drop-shadow(0 20px 18px #000)}#lt{height:330px;object-fit:contain;position:relative;z-index:1}#lb{height:300px;object-fit:contain;margin-top:-18px}
+.pick h3{font:600 20px Cond;text-transform:uppercase;margin:24px 0 8px;color:var(--s)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}.opts button{border:1px solid #55555c;padding:8px 14px;font-size:15px}.opts [aria-pressed=true]{background:var(--w);color:var(--k);border-color:var(--w)}
+.cta{display:inline-block;margin-top:34px;background:var(--chrome);color:var(--k);font:600 23px Cond;text-transform:uppercase;padding:15px 28px;text-decoration:none;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+/* PEDIDO */
+#como{padding:100px 20px}
+ol{list-style:none;margin-top:44px;border-top:1px solid #35353a}
+li{display:grid;grid-template-columns:90px 1fr 1.3fr;gap:20px;align-items:baseline;padding:30px 0;border-bottom:1px solid #35353a}
+li b{font:400 54px Bod}li strong{font:600 28px Cond;text-transform:uppercase}li span{color:var(--s)}
+footer{text-align:center;padding:40px 20px calc(30px + env(safe-area-inset-bottom))}
+footer img{width:min(70vw,300px);margin:0 auto 26px;border-radius:50%}
+.ads{margin-top:56px;font-size:11px;letter-spacing:.12em;color:#77777f}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,160%);visibility:hidden;background:#fff;color:#000;padding:14px 18px;width:min(92vw,420px);z-index:30;transition:.3s;font-size:15px}
+#toast.on{transform:translate(-50%,0);visibility:visible}#toast a{font-weight:700;display:block;margin-top:6px}
+@media(max-width:760px){.grid{column-gap:0}.it,.it.big{grid-column:span 12}.par{grid-template-columns:1fr}.look{min-height:520px}#lt{height:270px}#lb{height:250px}li{grid-template-columns:64px 1fr}li span{grid-column:2}nav span a:first-child{display:none}}
+@media(min-width:761px){.pc{top:41%;height:44svh}.cap h1,.cap h2{font-size:min(58px,7.5svh)}.cap{bottom:3svh}}
+@media(max-width:360px){nav span a{margin-left:14px;font-size:14px}nav b{font-size:16px;letter-spacing:.2em}footer .cta{font-size:19px;padding:13px 18px}h2{font-size:34px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<nav><a class="l" href="#hero" aria-label="Lumier Store, início"><b class="ch">LUMIER</b></a><span><a href="#pecas">Peças</a><a href="#par">Monte o par</a><a href="https://ig.me/m/lumier_store01" target="_blank" rel="noopener">Direct</a></span></nav>
+<main>
+<section id="hero" aria-label="Destaques">
+ <div class="stage">
+  <svg class="arc" viewBox="0 0 760 400" aria-hidden="true">
+   <defs><linearGradient id="m" x1="0" x2="1"><stop stop-color="#77777f"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#77777f"/></linearGradient></defs>
+   <path id="arc" d="M20 390 C20 -110 740 -110 740 390" fill="none" stroke="url(#m)" stroke-width="1.5"/>
+   <circle cx="20" cy="390" r="6" fill="#ddd"/><circle cx="740" cy="390" r="6" fill="#ddd"/>
+   <g id="star"><circle r="26" fill="#fff" opacity=".07"/><path fill="#fff" d="M0-38Q2-3 24 0Q2 3 0 38Q-2 3-24 0Q-2-3 0-38Z"/></g>
+  </svg>
+  <img class="pc" src="assets/jordan-preta.webp" alt="Camiseta preta Air Jordan Club">
+  <img class="pc" src="assets/puma-bmw.webp" alt="Camiseta Puma BMW Motorsport com mangas vermelha e azul">
+  <img class="pc" src="assets/short-nike.webp" alt="Short Nike de moletinho preto">
+  <img class="pc" src="assets/adidas-branco.webp" alt="Bermuda Adidas clara">
+  <div class="cap"><h1>Moda masculina<br>em Santa Rita</h1><p class="c">Entrega grátis na cidade · pedido pelo direct</p><p class="c hint">role para acender ↓</p></div>
+  <div class="cap"><h2>Puma BMW</h2><p>Azul-marinho, uma manga vermelha e a outra azul.</p></div>
+  <div class="cap"><h2>Short de moletinho</h2><p>Nike preto, cordão na cintura, estampa lateral.</p></div>
+  <div class="cap"><h2>Escolheu? Chama.</h2><p>Veja os tamanhos logo abaixo.</p></div>
+ </div>
+</section>
+<section id="pecas"><div class="wrap">
+ <h2>O que passou<br><i>pelos stories</i></h2>
+ <p class="lead">O tamanho está na etiqueta de cada peça. Estoque de loja pequena gira rápido, então confirme no direct antes de contar com ela.</p>
+ <div class="fil" role="group" aria-label="Filtrar por tamanho"><button aria-pressed="true" data-f="">Tudo</button><button aria-pressed="false" data-f="M">M</button><button aria-pressed="false" data-f="G">G</button></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+<section id="par"><div class="wrap">
+ <h2>Monte <i class="ch">o par</i></h2>
+ <div class="par">
+  <div class="look"><img id="lt" alt=""><img id="lb" alt=""></div>
+  <div class="pick"><h3>Em cima</h3><div class="opts" id="ot"></div><h3>Embaixo</h3><div class="opts" id="ob"></div>
+   <button class="cta" id="kit">Pedir esse par</button></div>
+ </div>
+</div></section>
+<section id="como"><div class="wrap">
+ <h2>Do story<br><i>até a sua porta</i></h2>
+ <ol><li><b class="ch">1</b><strong>Escolha a peça</strong><span>Toque em “Pedir no direct”. A mensagem com o nome e o tamanho já fica copiada.</span></li>
+ <li><b class="ch">2</b><strong>Cole no direct</strong><span>No Instagram da loja, segure no campo de texto, cole e envie. Ali você confirma se tem, o valor e o pagamento.</span></li>
+ <li><b class="ch">3</b><strong>Receba</strong><span>Em Santa Rita do Sapucaí a entrega é grátis.</span></li></ol>
+</div></section>
+</main>
+<footer><img src="assets/logo.webp" alt="Lumier Store" loading="lazy" width="300" height="300">
+ <a class="cta" href="https://www.instagram.com/lumier_store01/" target="_blank" rel="noopener">@lumier_store01</a>
+ <p class="ads">ADS — Agência Digital &amp; Sites</p></footer>
+<div id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const P={
+jp:{n:"Camiseta Air Jordan Club preta",d:"Estampa redonda em cinza e branco.",t:"M",i:"jordan-preta",big:1},
+jb:{n:"Camiseta Air Jordan Club branca",d:"Estampa redonda com o salto em vermelho.",t:"M G",i:"jordan-branca"},
+pu:{n:"Camiseta Puma BMW Motorsport",d:"Marinho com mangas vermelha e azul.",t:"",i:"puma-bmw"},
+np:{n:"Camiseta Nike Precision preta",d:"Logo pequeno na frente, estampa colorida nas costas.",t:"M",i:"nike-preta",v:"nike-precision",big:1},
+sn:{n:"Short Nike moletinho",d:"Preto, com cordão e estampa lateral.",t:"M",i:"short-nike"},
+ap:{n:"Bermuda Adidas preta",d:"Três listras grandes em branco.",t:"G",i:"adidas-preto"},
+ab:{n:"Bermuda Adidas clara",d:"Off-white com listras pretas.",t:"M",i:"adidas-branco"}};
+const src=k=>`assets/${k}.webp`;
+$('#grid').innerHTML=['jp','jb','sn','np','pu','ap','ab'].map(k=>{const p=P[k];return `<article class="it${p.big?' big':''}" data-t="${p.t}"><div class="ph"><img src="${src(p.i)}" alt="${p.n}" loading="lazy"><div class="tag"><small>TAM</small>${p.t.replace(' ',' · ')||'<small>consulte</small>'}</div></div><h3>${p.n}</h3><p>${p.d}${p.t?'':' Pergunte o tamanho.'}</p><div class="row"><button class="lk" data-o="${k}">Pedir no direct</button>${p.v?'<button class="lk" data-v="'+k+'">Ver as costas</button>':''}</div></article>`}).join('');
+function order(text){
+ const t=$('#toast'),show=ok=>{t.innerHTML=(ok?'Mensagem copiada: ':'Escreva no direct: ')+'“'+text+'”<a href="https://ig.me/m/lumier_store01" target="_blank" rel="noopener">Abrir o direct →</a>';t.classList.add('on');clearTimeout(t.h);t.h=setTimeout(()=>t.classList.remove('on'),12000)};
+ navigator.clipboard?navigator.clipboard.writeText(text).then(()=>show(1),()=>show(0)):show(0)}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.o){const p=P[b.dataset.o];order(`Oi! Vi no site: ${p.n}${p.t?' (tam. '+p.t.replace(' ',' ou ')+')':''}. Ainda tem?`)}
+ if(b.dataset.v){const p=P[b.dataset.v],im=b.closest('.it').querySelector('img'),back=im.src.includes(p.v)||im.dataset.back==='1';im.src=src(back?p.i:p.v);im.dataset.back=back?'':'1';b.textContent=back?'Ver as costas':'Ver a frente'}
+ if(b.dataset.f!==undefined){$$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('.it').forEach(c=>c.classList.toggle('off',!!b.dataset.f&&!c.dataset.t.includes(b.dataset.f)))}
+ if(b.dataset.s){sel[b.dataset.s]=b.dataset.k;draw()}
+ if(b.id==='kit'){const a=P[sel.t],c=P[sel.b];order(`Oi! Montei um par no site: ${a.n} + ${c.n}. Tem os dois?`)}});
+const sel={t:'jp',b:'ab'},short={jp:'Jordan preta',jb:'Jordan branca',pu:'Puma BMW',np:'Nike preta',sn:'Short Nike',ap:'Adidas preta',ab:'Adidas clara'};
+for(const [s,el,keys] of [['t','#ot',['jp','jb','pu','np']],['b','#ob',['sn','ap','ab']]])$(el).innerHTML=keys.map(k=>`<button data-s="${s}" data-k="${k}">${short[k]} · ${P[k].t||'consulte'}</button>`).join('');
+function draw(){$$('[data-s]').forEach(x=>x.setAttribute('aria-pressed',sel[x.dataset.s]===x.dataset.k));for(const [s,id] of [['t','#lt'],['b','#lb']]){const p=P[sel[s]];$(id).src=src(p.i);$(id).alt=p.n}}draw();
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.4}).observe&&0;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.4});$$('.it').forEach(x=>io.observe(x));
+/* hero: a estrela percorre o arco e cada trecho acende uma peça */
+const hero=$('#hero'),pcs=$$('.pc'),caps=$$('.cap'),path=$('#arc'),star=$('#star'),len=path.getTotalLength(),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let cur=0,to=0,raf=0;
+function paint(){cur+=(to-cur)*(rm?1:.14);if(Math.abs(to-cur)<.0005)cur=to;
+ const pt=path.getPointAtLength(len*(.5+cur*.45));star.setAttribute('transform',`translate(${pt.x} ${pt.y}) rotate(${cur*180})`);
+ const x=cur*(pcs.length-1);
+ pcs.forEach((el,i)=>{const d=x-i,a=Math.max(0,1-Math.abs(d)*1.9);el.style.opacity=Math.min(1,a*1.6);el.style.transform=`translate(-50%,-50%) translateX(${rm?0:-d*34}vw) rotate(${rm?0:-d*10}deg) scale(${.82+.18*a})`;
+  caps[i].style.opacity=Math.max(0,1-Math.abs(d)*2.6);caps[i].style.transform=`translateY(${Math.abs(d)*30}px)`});
+ raf=cur===to?0:requestAnimationFrame(paint)}
+function scroll(){to=Math.min(1,Math.max(0,scrollY/(hero.offsetHeight-innerHeight)));$('nav').classList.toggle('on',scrollY>hero.offsetHeight-innerHeight);if(!raf)raf=requestAnimationFrame(paint)}
+addEventListener('scroll',scroll,{passive:true});addEventListener('resize',scroll);scroll();
+</script></body></html>
